@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { usePathname } from 'next/navigation';
 import Link from 'next/link';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Download } from 'lucide-react';
 import { navLinks } from '@/lib/data';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
@@ -41,6 +41,12 @@ export default function Header() {
         </Link>
         <nav className="hidden md:flex md:items-center md:gap-2">
           <NavLinks />
+          <Button asChild variant="outline" size="sm" className="ml-4">
+            <a href="/Aman_Tamboli_CV.txt" download>
+              <Download className="mr-2 h-4 w-4" />
+              Download CV
+            </a>
+          </Button>
         </nav>
         <div className="md:hidden">
           <Button variant="ghost" size="icon" onClick={() => setIsOpen(!isOpen)}>
@@ -52,6 +58,12 @@ export default function Header() {
         <div className="md:hidden border-t">
           <nav className="flex flex-col items-center gap-4 px-2 pt-2 pb-4">
             <NavLinks />
+            <Button asChild variant="outline" size="sm" className="mt-2">
+              <a href="/Aman_Tamboli_CV.txt" download>
+                <Download className="mr-2 h-4 w-4" />
+                Download CV
+              </a>
+            </Button>
           </nav>
         </div>
       )}
