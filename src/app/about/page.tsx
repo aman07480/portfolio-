@@ -5,7 +5,7 @@ export default function AboutPage() {
   return (
     <div className="flex min-h-screen flex-col">
       <Header />
-      <main className="pt-16">
+      <main className="pt-24">
         <AboutSection />
       </main>
     </div>
