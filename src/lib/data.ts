@@ -49,6 +49,6 @@ export const contactInfo = [
     { icon: Mail, text: "aman.tamboli@example.com", href: "mailto:aman.tamboli@example.com" },
     { icon: MapPin, text: "Ugaon, Nashik", href: "#" },
     { icon: Github, text: "github.com/aman07480", href: "https://github.com/aman07480" },
-    { icon: Linkedin, text: "linkedin.com/in/aman-tamboli", href: "#" },
+    { icon: Linkedin, text: "Aman Tamboli", href: "https://www.linkedin.com/in/aman-tamboli-45a249242/" },
     { icon: Briefcase, text: "Naukri Profile", href: "#" },
 ];
