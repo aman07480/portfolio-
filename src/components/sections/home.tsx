@@ -30,8 +30,8 @@ export default function HomeSection() {
         <h2 className="text-4xl font-bold text-primary md:text-6xl">Aman Tamboli</h2>
         <p className="mt-2 text-xl font-medium text-foreground md:text-2xl">Python Developer</p>
         <p className="mt-1 text-md text-muted-foreground md:text-lg">FutureBright IT Solutions Pvt. Ltd., Nashik</p>
-        <Button asChild size="sm" className="mt-8">
-          <a href="/Aman_Tamboli_CV.txt" download>
+        <Button asChild size="sm" className="mt-8 bg-primary hover:bg-primary/90 text-primary-foreground transition-all duration-300 hover:shadow-lg hover:shadow-accent/30">
+          <a href="/Aman_Tamboli_CV.pdf" download>
             <Download className="mr-2 h-4 w-4" />
             Download CV
           </a>
